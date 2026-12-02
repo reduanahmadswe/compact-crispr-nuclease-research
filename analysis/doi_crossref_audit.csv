@@ -1,0 +1,75 @@
+doi,status,crossref_title,title_similarity,crossref_year,csv_year,crossref_type
+10.1126/science.abb1400,resolved,CRISPR-CasΦ from huge phages is a hypercompact genome editor,1.0,2020,2020,journal-article
+10.1038/s41586-021-04058-1,resolved,Transposon-associated TnpB is a programmable RNA-guided DNA endonuclease,1.0,2021,2021,journal-article
+10.1126/science.abj6856,resolved,The widespread IS200/IS605 transposon family encodes diverse programmable RNA-guided endonucleases,1.0,2021,2021,journal-article
+10.1073/pnas.2308224120,resolved,"Diversity, evolution, and classification of the RNA-guided nucleases TnpB and Cas12",1.0,2023,2023,journal-article
+10.1093/nar/gkab179,resolved,Structural basis for substrate recognition and cleavage by the dimerization-dependent CRISPR–Cas12f nuclease,1.0,2021,2021,journal-article
+10.1038/s41589-021-00868-6,resolved,Programmed genome editing by a miniature CRISPR-Cas12f nuclease,1.0,2021,2021,journal-article
+10.1016/j.molcel.2021.08.008,resolved,Engineered miniature CRISPR-Cas system for mammalian genome regulation and editing,1.0,2021,2021,journal-article
+10.1038/s41467-022-33346-1,resolved,Comprehensive assessment of miniature CRISPR-Cas12f nucleases for gene disruption,1.0,2022,2022,journal-article
+10.1089/crispr.2023.0006,resolved,Discovery and Characterization of Novel Type V Cas12f Nucleases with Diverse Protospacer Adjacent Motif Prefer,1.0,2023,2023,journal-article
+10.1016/j.cell.2023.08.031,resolved,An AsCas12f-based compact genome-editing tool derived by deep mutational scanning and structural analysis,1.0,2023,2023,journal-article
+10.1038/s41594-026-01788-6,resolved,Comparative characterization of Cas12f orthologs reveals mechanistic features underlying enhanced genome editi,1.0,2026,2026,journal-article
+10.1038/s41586-023-05826-x,resolved,TnpB structure reveals minimal functional core of Cas12 nuclease family,1.0,2023,2023,journal-article
+10.1038/s41586-023-06356-2,resolved,Fanzor is a eukaryotic programmable RNA-guided endonuclease,1.0,2023,2023,journal-article
+10.1038/s41586-024-07598-4,resolved,TnpB homologues exapted from transposons are RNA-guided transcription factors,1.0,2024,2024,journal-article
+10.1038/s41587-023-01857-x,resolved,Evolutionary mining and functional characterization of TnpB nucleases identify efficient miniature genome edit,1.0,2023,2024,journal-article
+10.1038/s41589-024-01669-3,resolved,Assessing and engineering the IscB–ωRNA system for programmed genome editing,1.0,2024,2024,journal-article
+10.1038/s41467-022-34378-3,resolved,"Structure of the IscB–ωRNA ribonucleoprotein complex, the likely ancestor of CRISPR-Cas9",1.0,2022,2022,journal-article
+10.1126/science.aed6123,resolved,Structure and evolution-guided design of minimal RNA-guided nucleases,1.0,2026,2026,journal-article
+10.1016/j.cell.2025.09.004,resolved,Functional RNA splitting drove the evolutionary emergence of type V CRISPR-Cas systems from transposons,1.0,2025,2025,journal-article
+10.1101/2025.02.11.637750,resolved,Mutational scanning of TnpB reveals latent activity for genome editing,1.0,2025,2025,posted-content
+10.1089/crispr.2024.0010,resolved,Viral Delivery of Compact CRISPR-Cas12f for Gene Editing Applications,1.0,2024,2024,journal-article
+10.1038/s41587-024-02485-9,resolved,Biology and applications of CRISPR–Cas12 and transposon-associated homologs,1.0,2024,2024,journal-article
+10.1093/nar/gkad890,resolved,CasPEDIA Database: a functional classification system for class 2 CRISPR-Cas enzymes,1.0,2023,2024,journal-article
+10.1093/nar/gkz915,resolved,"CRISPRCasdb a successor of CRISPRdb containing CRISPR arrays and cas genes from complete genome sequences, and",1.0,2019,2020,journal-article
+10.1038/s41564-025-02180-8,resolved,An updated evolutionary classification of CRISPR–Cas systems including rare variants,1.0,2025,2025,journal-article
+10.1093/nar/gkae1010,resolved,UniProt: the Universal Protein Knowledgebase in 2025,1.0,2024,2024,journal-article
+10.1093/nar/gkae1082,resolved,InterPro: the protein sequence classification resource in 2025,1.0,2024,2024,journal-article
+10.1093/nar/gkae997,resolved,The Pfam protein families database: embracing AI/ML,1.0,2024,2024,journal-article
+10.1126/science.ade2574,resolved,Evolutionary-scale prediction of atomic-level protein structure with a language model,1.0,2023,2023,journal-article
+10.1109/TPAMI.2021.3095381,resolved,ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning,1.0,2022,2022,journal-article
+10.1126/science.ads0018,resolved,Simulating 500 million years of evolution with a language model,1.0,2025,2025,journal-article
+10.1038/s41592-026-03050-9,resolved,Compressing the collective knowledge of ESM into a single protein language model,1.0,2026,2026,journal-article
+10.1101/2021.07.09.450648,resolved,Language models enable zero-shot prediction of the effects of mutations on protein function,1.0,2021,2021,posted-content
+10.1038/s41467-024-51844-2,resolved,Fine-tuning protein language models boosts predictions across diverse tasks,1.0,2024,2024,journal-article
+10.1038/s41598-025-05674-x,resolved,Medium-sized protein language models perform well at transfer learning on realistic datasets,1.0,2025,2025,journal-article
+10.1093/bib/bbaf381,resolved,PLMFit: benchmarking transfer learning with protein language models for protein engineering,1.0,2025,2025,journal-article
+10.1016/j.sbi.2025.102997,resolved,Are protein language models the new universal key?,1.0,2025,2025,journal-article
+10.1016/j.biotechadv.2026.108945,resolved,Interpreting embeddings from genome and protein language models,1.0,2026,2026,journal-article
+10.1186/s12859-026-06491-3,resolved,Protein language models are accidental taxonomists,1.0,2026,2026,journal-article
+10.1093/bib/bbaf047,resolved,Do protein language models learn phylogeny?,1.0,2024,2024,journal-article
+10.64898/2026.11.04.764373,resolved,Protify: A Benchmarking Platform Revealing Task Dependence and Homology Leakage in Protein Language Model Eval,1.0,2026,2026,posted-content
+10.1142/s0219720026500174,resolved,Homology Leakage Inflates Performance on a Protein Functional-Class Benchmark,1.0,2026,2026,journal-article
+10.3389/fbinf.2026.1925740,resolved,Architectural good practices for reproducible benchmarking in protein machine learning,1.0,2026,2026,journal-article
+10.3390/insects17090928,resolved,"Evaluating Sequence Foundation Models for Insect Olfactory Gene Discovery: Failure Modes, Evidence Standards, ",1.0,2026,2026,journal-article
+10.3389/fbinf.2026.2010708,resolved,"Epistemic blind spots in protein function prediction: uncertainty, homology bias and failure modes in deep lea",1.0,2026,2026,journal-article
+10.64898/2026.05.25.727711,resolved,MINA: Do frozen DNA encoders beat sequence composition? A homology-aware linear-probe benchmark,1.0,2026,2026,posted-content
+10.64898/2026.03.31.715487,resolved,Protein Language Models Outperform BLAST for Evolutionarily Distant Enzymes: A Systematic Benchmark of EC Numb,1.0,2026,2026,posted-content
+10.1038/s41467-024-46808-5,resolved,PLMSearch: Protein language model powers accurate and fast sequence search for remote homology,1.0,2024,2024,journal-article
+10.1038/s41587-024-02353-6,resolved,"Fast, sensitive detection of protein homologs using deep dense retrieval",1.0,2024,2025,journal-article
+10.7554/eLife.91415,resolved,Sensitive remote homology search by local alignment of small positional embeddings from protein language model,1.0,2024,2024,journal-article
+10.1073/pnas.2211823120,resolved,Improved global protein homolog detection with major gains in function identification,1.0,2023,2023,journal-article
+10.1093/bioinformatics/btad029,resolved,CATHe: detection of remote homologues for CATH superfamilies using embeddings from protein language models,1.0,2023,2023,journal-article
+10.1371/journal.pcbi.1012639,resolved,Benchmarking uncertainty quantification for protein engineering,1.0,2025,2025,journal-article
+10.1093/oxfimm/iqag003,resolved,ImmUQBench: a benchmark on uncertainty quantification of protein immunogenicity prediction,1.0,2026,2026,journal-article
+10.1016/j.ijbiomac.2025.142309,resolved,CasPro-ESM2: Accurate identification of Cas proteins integrating pre-trained protein language model and multi-,1.0,2025,2025,journal-article
+10.1021/acssynbio.5c00631,resolved,TEMC-Cas: Accurate Cas Protein Classification via Combined Contrastive Learning and Protein Language Models,1.0,2025,2025,journal-article
+10.1109/TCBBIO.2026.3693528,resolved,Robust CRISPR-Cas Protein Identification Using Max-Margin Regularized Transformer Models,1.0,2026,2026,journal-article
+10.1021/acssynbio.6c00398,resolved,DeepCRISPR-Typer: Accurate CRISPR-Cas Identification and Subtyping in Metagenomes via Integrated Deep Learning,1.0,2026,2026,journal-article
+10.1093/bib/bbac335,resolved,CRISPRCasStack: a stacking strategy-based ensemble learning framework for accurate identification of Cas prote,1.0,2022,2022,journal-article
+10.1038/s41467-025-63160-4,resolved,Discovery of CRISPR-Cas12a clades using a large language model,1.0,2025,2025,journal-article
+10.1093/gigascience/giaa062,resolved,CRISPRcasIdentifier: Machine learning for accurate identification and classification of CRISPR-Cas systems,1.0,2020,2020,journal-article
+10.1038/s41586-025-09298-z,resolved,Design of highly functional genome editors by modelling CRISPR–Cas sequences,1.0,2025,2025,journal-article
+10.1038/s41587-025-02995-0,resolved,Customizing CRISPR–Cas PAM specificity with protein language models,1.0,2026,2026,journal-article
+10.1038/s41467-025-65311-z,resolved,Protein-nucleic acid language model-assisted design of precise and compact adenine base editor,1.0,2025,2025,journal-article
+10.1038/s41467-024-54365-0,resolved,Discovering CRISPR-Cas system with self-processing pre-crRNA capability by foundation models,1.0,2024,2024,journal-article
+10.1126/science.adv7924,resolved,DefensePredictor: A machine learning model to discover prokaryotic immune systems,1.0,2026,2026,journal-article
+10.1093/gigascience/giae062,resolved,Deepdefense: annotation of immune systems in prokaryotes using deep learning,1.0,2024,2024,journal-article
+10.1021/acs.jcim.4c00625,resolved,Identification of Family-Specific Features in Cas9 and Cas12 Proteins: A Machine Learning Approach Using Compl,1.0,2024,2024,journal-article
+10.1038/nbt.3988,resolved,MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets,1.0,2017,2017,journal-article
+10.1093/bioinformatics/bts565,resolved,CD-HIT: accelerated for clustering the next-generation sequencing data,1.0,2012,2012,journal-article
+10.1371/journal.pcbi.1002195,resolved,Accelerated Profile HMM Searches,1.0,2011,2011,journal-article
+10.1186/1471-2105-10-421,resolved,BLAST+: architecture and applications,1.0,2009,2009,journal-article
+10.1038/s41587-023-01773-0,resolved,Fast and accurate protein structure search with Foldseek,1.0,2023,2023,journal-article
+10.1101/2023.12.07.570727,resolved,ProteinGym: Large-Scale Benchmarks for Protein Design and Fitness Prediction,1.0,2023,2023,posted-content

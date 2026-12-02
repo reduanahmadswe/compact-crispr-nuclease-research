@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Credentials - never commit these
+.env
+*.key
+*.pem
+secrets.yaml
+credentials.json
+
+# Downloaded sequence data (re-create with scripts/download_data.py)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/embeddings/
+data/processed/*.fasta
+data/processed/sequences_filtered.*
+*.npz
+*.npy
+
+# Model weights
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Scratch
+.DS_Store
+Thumbs.db
+tmp/
+*.log
+results/plots/*.tmp.png

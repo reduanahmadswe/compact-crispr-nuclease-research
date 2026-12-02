@@ -1,0 +1,45 @@
+MIT License
+
+Copyright (c) 2026 The author(s) of the
+compact-crispr-nuclease-research repository
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+SCOPE OF THIS LICENSE
+
+This MIT license covers ONLY the original content of this repository: the
+source code under src/, scripts/, tests/ and notebooks/, the documentation
+under docs/, the derived analysis tables under analysis/ and the figures under
+figures/.
+
+It does NOT cover, and the repository authors claim no ownership of:
+
+  * UniProtKB sequence and annotation data (CC BY 4.0, EMBL-EBI/SIB/PIR).
+    Not redistributed here; re-download with scripts/download_data.py.
+  * InterPro and Pfam signatures and classifications (CC0 1.0, EMBL-EBI).
+  * CasPEDIA database content (see caspedia.org for its terms).
+  * Bibliographic metadata retrieved from PubMed/NCBI, Crossref and OpenAlex.
+  * Any pretrained model weights (ESM-2: MIT, Meta AI; ESM-C: see the
+    EvolutionaryScale repository, which carries both 'mit' and 'other' license
+    tags; ProtT5/ProtTrans: see the Rostlab repository).
+  * Third-party tools invoked as external binaries (MMseqs2, BLAST+, HMMER,
+    MAFFT), each under its own license.
+
+See docs/data_licensing_and_attribution.md for details.

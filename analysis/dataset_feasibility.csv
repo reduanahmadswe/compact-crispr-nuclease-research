@@ -1,0 +1,8 @@
+family,interpro,n_uniprot,reviewed_swissprot,evidence_protein_level,evidence_transcript,inferred_from_homology,predicted,fragments,n_species,median_length_aa,p05_length,p95_length,annotation_score_1,uniprot_query,pct_experimental
+Cas12f1-like / TNB domain,IPR010095,27370,27,14,2,19108,8246,2104,4698,394,101,511,27295,(xref:interpro-IPR010095),0.051
+TnpB-like,IPR053522,1193,1,1,0,1184,8,30,565,373,351,398,1191,(xref:interpro-IPR053522),0.084
+IscB-like,IPR047693,1247,0,0,1,18,1228,48,486,429,255,489,1240,(xref:interpro-IPR047693),0.0
+Cas12k,IPR049868,101,0,2,0,0,99,1,70,637,252,703,101,(xref:interpro-IPR049868),1.98
+Cas12a,IPR027620,66,2,6,0,1,59,0,62,1268,1060,1449,62,(xref:interpro-IPR027620),9.091
+Cas12b,IPR053603,21,1,1,0,0,20,0,19,1108,542,1472,20,(xref:interpro-IPR053603),4.762
+Cas9,IPR028629,1679,13,21,0,1420,238,14,1550,1203,620,1522,267,(xref:interpro-IPR028629),1.251

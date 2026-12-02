@@ -1,0 +1,24 @@
+# Core analysis stack - required for everything in src/ except embedding extraction.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+matplotlib>=3.7
+seaborn>=0.13
+statsmodels>=0.14
+biopython>=1.81
+requests>=2.31
+pyyaml>=6.0
+
+# Optional: faster columnar I/O for the filtered sequence table.
+pyarrow>=14.0
+
+# GPU embedding extraction only (install in the Colab / CUDA environment).
+# torch>=2.1
+# transformers>=4.40
+# fair-esm>=2.0.0
+# esm>=3.0.0          # ESM-C (EvolutionaryScale); check the repo LICENSE before use
+
+# External binaries are NOT pip-installable. Install with conda/bioconda:
+#   conda install -c bioconda mmseqs2 blast hmmer mafft
+# MMseqs2 has no native Windows build - use WSL2 or Colab.

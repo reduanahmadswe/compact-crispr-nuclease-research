@@ -1,0 +1,26 @@
+claim,reported,recomputed,match
+Cas12f1-like / TNB domain: n_uniprot,27370.0,27370.0,True
+Cas12f1-like / TNB domain: protein-level evidence,14.0,14.0,True
+TnpB-like: n_uniprot,1193.0,1193.0,True
+TnpB-like: protein-level evidence,1.0,1.0,True
+IscB-like: n_uniprot,1247.0,1247.0,True
+IscB-like: protein-level evidence,0.0,0.0,True
+Cas12k: n_uniprot,101.0,101.0,True
+Cas12k: protein-level evidence,2.0,2.0,True
+Cas12a: n_uniprot,66.0,66.0,True
+Cas12a: protein-level evidence,6.0,6.0,True
+Cas12b: n_uniprot,21.0,21.0,True
+Cas12b: protein-level evidence,1.0,1.0,True
+Cas9: n_uniprot,1679.0,1679.0,True
+Cas9: protein-level evidence,21.0,21.0,True
+clusters at 90% identity,1114.0,1114.0,True
+TnpB-like clusters at 90%,217.0,217.0,True
+IscB-like clusters at 90%,248.0,248.0,True
+clusters at 50% identity,369.0,369.0,True
+TnpB-like clusters at 50%,25.0,25.0,True
+IscB-like clusters at 50%,37.0,37.0,True
+clusters at 30% identity,115.0,115.0,True
+TnpB-like clusters at 30%,9.0,9.0,True
+IscB-like clusters at 30%,7.0,7.0,True
+TnpB-like -> Cas12f1-like median best-hit identity,71.0,71.0,True
+total pairwise alignments,844350.0,844350.0,True

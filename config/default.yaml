@@ -1,0 +1,60 @@
+# Default configuration. Override with --config myconfig.yaml on any script.
+project: compact-crispr-nuclease-research
+seed: 0
+
+paths:
+  raw: data/raw
+  processed: data/processed
+  metadata: data/metadata
+  external_test: data/external_test
+  results: results
+
+uniprot:
+  stream_url: https://rest.uniprot.org/uniprotkb/stream
+  search_url: https://rest.uniprot.org/uniprotkb/search
+  tsv_fields: accession,id,protein_name,length,reviewed,protein_existence,organism_name,lineage,fragment,annotation_score
+  # InterPro signatures define the "silver" class labels. They are NOT functional labels.
+  families:
+    Cas12f1like_IPR010095: "(xref:interpro-IPR010095)"
+    TnpBlike_IPR053522: "(xref:interpro-IPR053522)"
+    IscBlike_IPR047693: "(xref:interpro-IPR047693)"
+    Cas9_IPR028629: "(xref:interpro-IPR028629)"
+    Cas12a_IPR027620: "(xref:interpro-IPR027620)"
+    Cas12b_IPR053603: "(xref:interpro-IPR053603)"
+    Cas12k_IPR049868: "(xref:interpro-IPR049868)"
+
+filtering:
+  drop_fragments: true
+  allowed_residues: ACDEFGHIKLMNPQRSTVWY
+  length_percentile_low: 5
+  length_percentile_high: 95
+  absolute_min_length: 100
+  absolute_max_length: 2500
+
+clustering:
+  mmseqs_binary: mmseqs
+  min_seq_id: 0.30
+  coverage: 0.80
+  cov_mode: 0
+
+splits:
+  n_folds: 5
+  build_leaky_contrast: true
+
+embeddings:
+  models:
+    - facebook/esm2_t12_35M_UR50D
+    - facebook/esm2_t30_150M_UR50D
+    - facebook/esm2_t33_650M_UR50D
+  # ESM-2 config.json reports max_position_embeddings = 1026 (verified 2026-12-02).
+  # Sequences longer than this are handled by the declared long_sequence_policy.
+  max_tokens: 1022
+  long_sequence_policy: chunk_mean   # one of: chunk_mean | truncate
+  dtype: float16
+  shard_size: 2000                   # checkpoint every N sequences (Colab-safe)
+
+evaluation:
+  identity_strata: [[0, 30], [30, 50], [50, 101]]
+  n_bootstrap: 1000
+  bootstrap_unit: cluster            # never 'sequence' - it understates the CI
+  primary_metric: mcc

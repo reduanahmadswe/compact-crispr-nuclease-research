@@ -1,0 +1,8 @@
+identity_threshold_pct,n_sequences,n_clusters,reduction_pct,clusters_Cas12a,clusters_Cas12b,clusters_Cas12f1-like,clusters_Cas12k,clusters_Cas9,clusters_IscB-like,clusters_TnpB-like
+90,1300,1114,14.3,60,20,384,80,119,248,217
+70,1300,760,41.5,54,17,309,46,108,151,95
+50,1300,369,71.6,38,13,180,22,64,37,25
+40,1300,223,82.8,18,8,126,11,42,16,9
+30,1300,115,91.2,3,5,77,4,19,7,9
+25,1300,81,93.8,2,3,58,1,13,4,8
+20,1300,57,95.6,1,3,42,1,10,4,7

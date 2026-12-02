@@ -1,0 +1,167 @@
+{
+ "generated_utc": "2026-12-02T06:42:10.191980Z",
+ "note": "sha256 of every file copied or derived from the original feasibility study",
+ "files": [
+  {
+   "path": "literature/literature_corpus.csv",
+   "description": "74 API-verified references",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 22969,
+   "sha256": "79f865ee0085d90e376739c5c9e80c808311bca68db77ce1a411ce1c8b4142f3"
+  },
+  {
+   "path": "analysis/gap_verification.csv",
+   "description": "Research-gap status table",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 6276,
+   "sha256": "05e71db0a06455f2453926be2f0ced4b50e160b713cd8c1d831e56901ec84db2"
+  },
+  {
+   "path": "analysis/dataset_feasibility.csv",
+   "description": "Per-family UniProt counts and evidence levels",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 896,
+   "sha256": "d4c027239401bd597eb6ec07c610595690a6c31b45429fa951d09d190150e126"
+  },
+  {
+   "path": "analysis/redundancy_report.csv",
+   "description": "Cluster counts at 7 identity thresholds",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 447,
+   "sha256": "c00d342b7e66a25babf3d196254ceb33a60d03562575ab05f4b3ffc782a5b37e"
+  },
+  {
+   "path": "analysis/cross_family_identity.csv",
+   "description": "Cross-family median best-hit identity",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 1035,
+   "sha256": "10e44c4563f922be6974d961d7e4494e552f2d32af421bc1c74ff82354674c6b"
+  },
+  {
+   "path": "analysis/model_comparison.csv",
+   "description": "Verified model/baseline configurations",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 1630,
+   "sha256": "fd776a16d8a4e124a15539908ea97c8d42188e27c5a8067b6f9e9f0bb6998c2c"
+  },
+  {
+   "path": "analysis/direction_scoring.csv",
+   "description": "Weighted scoring of 6 research directions",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 2077,
+   "sha256": "a1a08503c51648f456e83199cf2aabbb1716eb3f4e17330170e8b7d7649182fc"
+  },
+  {
+   "path": "src/sequence_analysis/pairwise_identity.py",
+   "description": "Original identity-matrix script",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 2708,
+   "sha256": "6777df879e344dc84e5a791a1f0af491d04d5cc29ba8046cbcd4be317608b9b2"
+  },
+  {
+   "path": "figures/fig_family_availability.png",
+   "description": "Figure 1",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 145192,
+   "sha256": "ee8a8d73952f702504a9f1fd8b27617f216eb06046ae4cbce932a103160fe69f"
+  },
+  {
+   "path": "figures/fig_redundancy_identity.png",
+   "description": "Figure 2",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 284073,
+   "sha256": "0f5660912474e9e11fcf91e419f7d37ed087ffa25e2a874c3f958ad5605f4d44"
+  },
+  {
+   "path": "figures/fig_pipeline.png",
+   "description": "Figure 3",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 318597,
+   "sha256": "299932a70220b2790ae9dcf3e3a030ffaa10d6fc4c069af50aff23a57a4fef75"
+  },
+  {
+   "path": "figures/fig_roadmap.png",
+   "description": "Figure 4",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 164961,
+   "sha256": "c9b1278323469c7c812889bfeb59d2668ea773b29599f4a8715a728a038adc43"
+  },
+  {
+   "path": "docs/research_proposal_bengali.md",
+   "description": "Original Bengali proposal (source document)",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 63107,
+   "sha256": "417163b7764d756a57fde2c9f91b766f7e3593996439664efd05902cb58d08a5"
+  },
+  {
+   "path": "analysis/doi_crossref_audit.csv",
+   "description": "Crossref resolution check of all 74 DOIs",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 11155,
+   "sha256": "0c7fff5c447e679ec2c2b0ceb7a496be05c38afaa5a2e83796ae4527386a8e29"
+  },
+  {
+   "path": "analysis/numeric_reproduction_audit.csv",
+   "description": "Recomputation of reported values from source files",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 1156,
+   "sha256": "db855826bb699bdd2079874be9e7b0dd1f905479681a3d275dfc60b8f7a0798c"
+  },
+  {
+   "path": "data/processed/identity_sample_1300.csv",
+   "description": "1,300 sampled sequences used for the identity matrix",
+   "origin": "produced by the feasibility study (original research material)",
+   "bytes": 746895,
+   "sha256": "2d181422f315b583b192bd5f7c3e823b2bf6f39cc59eaa54073559d9f51e4af0"
+  },
+  {
+   "path": "data/metadata/Cas12f1like_IPR010095_accessions.tsv",
+   "description": "Accession-level provenance for Cas12f1like_IPR010095 (no sequences; sequences are re-downloaded by scripts/download_data.py)",
+   "origin": "derived from UniProtKB 2026-12-02",
+   "bytes": 2163121,
+   "sha256": "18034dedb78ed3962ae47c90d53e047b41e9e2335aaca07067793b20c0d6a084"
+  },
+  {
+   "path": "data/metadata/TnpBlike_IPR053522_accessions.tsv",
+   "description": "Accession-level provenance for TnpBlike_IPR053522 (no sequences; sequences are re-downloaded by scripts/download_data.py)",
+   "origin": "derived from UniProtKB 2026-12-02",
+   "bytes": 100971,
+   "sha256": "ab74c0b0ce5147ac7fb484e1a8427c1321d494929110026aa8f884088062028e"
+  },
+  {
+   "path": "data/metadata/IscBlike_IPR047693_accessions.tsv",
+   "description": "Accession-level provenance for IscBlike_IPR047693 (no sequences; sequences are re-downloaded by scripts/download_data.py)",
+   "origin": "derived from UniProtKB 2026-12-02",
+   "bytes": 85950,
+   "sha256": "f952f1f1e890d09232d3227f618c0936f61aac8b83fb7f1e3eb0335b8a9ca37b"
+  },
+  {
+   "path": "data/metadata/Cas9_IPR028629_accessions.tsv",
+   "description": "Accession-level provenance for Cas9_IPR028629 (no sequences; sequences are re-downloaded by scripts/download_data.py)",
+   "origin": "derived from UniProtKB 2026-12-02",
+   "bytes": 132617,
+   "sha256": "bfb26243acb828ba2bf19be73d165d3ca7681c218ea455c3cc7919200676f0c0"
+  },
+  {
+   "path": "data/metadata/Cas12a_IPR027620_accessions.tsv",
+   "description": "Accession-level provenance for Cas12a_IPR027620 (no sequences; sequences are re-downloaded by scripts/download_data.py)",
+   "origin": "derived from UniProtKB 2026-12-02",
+   "bytes": 4573,
+   "sha256": "d0587733bd3fdc3639619c4a88735ec30c01e1b7747ba15824ff30303e7e92eb"
+  },
+  {
+   "path": "data/metadata/Cas12b_IPR053603_accessions.tsv",
+   "description": "Accession-level provenance for Cas12b_IPR053603 (no sequences; sequences are re-downloaded by scripts/download_data.py)",
+   "origin": "derived from UniProtKB 2026-12-02",
+   "bytes": 1669,
+   "sha256": "f02b45341b4100d8de7477d762011f44ac082b4635e79945e2ee5f562b1592de"
+  },
+  {
+   "path": "data/metadata/Cas12k_IPR049868_accessions.tsv",
+   "description": "Accession-level provenance for Cas12k_IPR049868 (no sequences; sequences are re-downloaded by scripts/download_data.py)",
+   "origin": "derived from UniProtKB 2026-12-02",
+   "bytes": 7269,
+   "sha256": "49f6df68128a559a5adf17ad1b39e20edecfa25690d2fb82d59f2f9f94e5b974"
+  }
+ ]
+}

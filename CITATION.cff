@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Leakage-Controlled Benchmarking of Frozen Protein Language Model Representations for Compact RNA-Guided Nuclease Family Assignment"
+abstract: >-
+  A feasibility study and reproducible benchmark design for evaluating frozen
+  protein language model representations (ESM-2, ESM-C, ProtT5) against
+  alignment and profile-HMM baselines on compact RNA-guided nuclease family
+  assignment, under homology-controlled data splits. This repository contains
+  the feasibility evidence, the verified literature corpus and the pipeline
+  code. It reports no experimental validation of nuclease activity.
+type: software
+# TODO before publishing: replace the placeholder author block with your details.
+authors:
+  - family-names: "REPLACE-WITH-YOUR-FAMILY-NAME"
+    given-names: "REPLACE-WITH-YOUR-GIVEN-NAME"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "REPLACE-WITH-YOUR-INSTITUTION"
+version: "0.1.0"
+date-released: "2026-12-02"
+license: MIT
+keywords:
+  - protein language models
+  - CRISPR-Cas
+  - Cas12f
+  - TnpB
+  - IscB
+  - homology-aware benchmarking
+  - data leakage
+  - bioinformatics
